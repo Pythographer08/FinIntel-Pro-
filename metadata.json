@@ -1,0 +1,7 @@
+{
+  "name": "FinIntel Pro - Gemini-Powered Financial Terminal",
+  "description": "A world-class financial intelligence platform featuring deep equity research, trade scenario analysis, and wealth advisory tools powered by Gemini 3 Pro and Flash.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
