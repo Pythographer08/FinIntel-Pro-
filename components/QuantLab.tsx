@@ -170,7 +170,7 @@ export default function QuantLab({ context }: QuantLabProps) {
               <div className="space-y-2 font-mono text-[9px] text-slate-500 h-[280px] overflow-y-auto">
                 <div className="text-blue-500 opacity-80">[09:00:00] Initializing simulation...</div>
                 <div>[09:00:02] Loading MCP::Historical_Data for {markets.join(', ')}</div>
-                <div>[09:00:05] Applying Liquidity Filter: AvgVol > $50M</div>
+                <div>[09:00:05] Applying Liquidity Filter: AvgVol &gt; $50M</div>
                 <div>[09:00:08] Processing signal matrix...</div>
                 <div>[09:00:12] Accounting for slippage (15bps)</div>
                 <div className="text-green-500 opacity-80">[09:00:15] Backtest complete. Alpha detected.</div>
