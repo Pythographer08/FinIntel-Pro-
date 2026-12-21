@@ -1,5 +1,5 @@
 # 🚀 FinIntel Pro: Multi-Agent Financial Intelligence Terminal
-
+# edit to run workflow again 
 FinIntel Pro is a world-class financial research and execution platform that bridges the gap between raw market data and actionable alpha. By orchestrating a swarm of specialized AI agents, the platform provides deep-dive research, strategy backtesting, and compliance-aware portfolio management in a high-density, terminal-grade interface.
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
